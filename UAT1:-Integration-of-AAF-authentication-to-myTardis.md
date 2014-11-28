@@ -1,4 +1,4 @@
-This UAT is to test the AAF login functionality of ImageTrove, follow the steps below to test the functionality:
+This UAT is to test the AAF (Australian Access Federation) login functionality of ImageTrove, follow the steps below to test the functionality:
 
 ## Steps:
 
