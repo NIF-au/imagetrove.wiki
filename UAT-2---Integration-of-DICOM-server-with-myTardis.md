@@ -12,7 +12,7 @@ When sending data, be sure to enter the Project ID in the "Referring Physician" 
 
 2. In the next dialog, select "Store_Transfer" and press Send:
 
-   ![UAT02-02.png](https://github.com/NIF-au/imagetrove/blob/master/wiki-images/UAT01-02.png)
+   ![UAT02-02.png](https://github.com/NIF-au/imagetrove/blob/master/wiki-images/UAT02-02.png)
 
 
 
